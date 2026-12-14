@@ -1,0 +1,32 @@
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 DASH-MPD.xsd" profiles="urn:mpeg:dash:profile:isoff-on-demand:2011" type="static" mediaPresentationDuration="PT27.027027S" minBufferTime="PT2S">
+  <Period id="0" start="PT0S">
+    <AdaptationSet id="0" contentType="video" mimeType="video/mp4" segmentAlignment="true" frameRate="11988/500" maxWidth="1280" maxHeight="720">
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" xmlns:cenc="urn:mpeg:cenc:2013" cenc:default_KID="466a5cfd-3aa3-4823-211c-fc21ed0e394a" value="cenc"/>
+      
+      <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0">
+        <cenc:pssh xmlns:cenc="urn:mpeg:cenc:2013">AAACenBzc2gAAAAAmgTweZhAQoarkuZb4IhflQAAAlpaAgAAAQABAFACPABXAFIATQBIAEUAQQBEAEUAUgAgAHgAbQBsAG4AcwA9ACIAaAB0AHQAcAA6AC8ALwBzAGMAaABlAG0AYQBzAC4AbQBpAGMAcgBvAHMAbwBmAHQALgBjAG8AbQAvAEQAUgBNAC8AMgAwADAANwAvADAAMwAvAFAAbABhAHkAUgBlAGEAZAB5AEgAZQBhAGQAZQByACIAIAB2AGUAcgBzAGkAbwBuAD0AIgA0AC4AMAAuADAALgAwACIAPgA8AEQAQQBUAEEAPgA8AFAAUgBPAFQARQBDAFQASQBOAEYATwA+ADwASwBFAFkATABFAE4APgAxADYAPAAvAEsARQBZAEwARQBOAD4APABBAEwARwBJAEQAPgBBAEUAUwBDAFQAUgA8AC8AQQBMAEcASQBEAD4APAAvAFAAUgBPAFQARQBDAFQASQBOAEYATwA+ADwASwBJAEQAPgAvAFYAeABxAFIAcQBNADYASQAwAGcAaABIAFAAdwBoADcAUQA0ADUAUwBnAD0APQA8AC8ASwBJAEQAPgA8AEwAQQBfAFUAUgBMAD4AaAB0AHQAcAA6AC8ALwBwAHIALgBkAGUAdgAuAGUAeABwAHIAZQBzAHMAcABsAGEAeQAuAGMAbwBtAC8AcABsAGEAeQByAGUAYQBkAHkALwBSAGkAZwBoAHQAcwBNAGEAbgBhAGcAZQByAC4AYQBzAG0AeAA8AC8ATABBAF8AVQBSAEwAPgA8AC8ARABBAFQAQQA+ADwALwBXAFIATQBIAEUAQQBEAEUAUgA+AA==</cenc:pssh>
+        <mspr:pro xmlns:mspr="urn:microsoft:playready">WgIAAAEAAQBQAjwAVwBSAE0ASABFAEEARABFAFIAIAB4AG0AbABuAHMAPQAiAGgAdAB0AHAAOgAvAC8AcwBjAGgAZQBtAGEAcwAuAG0AaQBjAHIAbwBzAG8AZgB0AC4AYwBvAG0ALwBEAFIATQAvADIAMAAwADcALwAwADMALwBQAGwAYQB5AFIAZQBhAGQAeQBIAGUAYQBkAGUAcgAiACAAdgBlAHIAcwBpAG8AbgA9ACIANAAuADAALgAwAC4AMAAiAD4APABEAEEAVABBAD4APABQAFIATwBUAEUAQwBUAEkATgBGAE8APgA8AEsARQBZAEwARQBOAD4AMQA2ADwALwBLAEUAWQBMAEUATgA+ADwAQQBMAEcASQBEAD4AQQBFAFMAQwBUAFIAPAAvAEEATABHAEkARAA+ADwALwBQAFIATwBUAEUAQwBUAEkATgBGAE8APgA8AEsASQBEAD4ALwBWAHgAcQBSAHEATQA2AEkAMABnAGgASABQAHcAaAA3AFEANAA1AFMAZwA9AD0APAAvAEsASQBEAD4APABMAEEAXwBVAFIATAA+AGgAdAB0AHAAOgAvAC8AcAByAC4AZABlAHYALgBlAHgAcAByAGUAcwBzAHAAbABhAHkALgBjAG8AbQAvAHAAbABhAHkAcgBlAGEAZAB5AC8AUgBpAGcAaAB0AHMATQBhAG4AYQBnAGUAcgAuAGEAcwBtAHgAPAAvAEwAQQBfAFUAUgBMAD4APAAvAEQAQQBUAEEAPgA8AC8AVwBSAE0ASABFAEEARABFAFIAPgA=</mspr:pro>
+      </ContentProtection>
+      <Representation id="2" bandwidth="1970580" width="1280" height="720" codecs="avc1.64001f" sar="1:1" mimeType="video/mp4">
+        <SegmentTemplate initialization="https://cdn.jsdelivr.net/gh/thefamousmoe/streamlite-files@97c1d018dd752f275657af71a7a36014c32ef9cd/rkinit/5f51a75a_ranscode_OVP_VOD_20260807T031150_1280x720_3000000_v_init.mp4" media="https://vod2.delivery.roku.com/63e1cdbb-75d6-4978-ab99-f5d15c27f7bb/dash/Movie_English_195778_21226_transcode_OVP_VOD_20260807T031150_1280x720_3000000_v_$Number%09d$.mp4" startNumber="1" timescale="11988">
+          <SegmentTimeline>
+            <S t="0" d="72000" r="3"/>
+            <S t="288000" d="36000"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation></AdaptationSet>
+    <AdaptationSet id="1" contentType="audio" mimeType="audio/mp4" segmentAlignment="true" startWithSAP="1" lang="en">
+      <Label>English (Original) [English]</Label>
+      <Representation id="6" bandwidth="133162" codecs="mp4a.40.2" audioSamplingRate="48000" mimeType="audio/mp4">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <SegmentTemplate initialization="https://vod2.delivery.roku.com/63e1cdbb-75d6-4978-ab99-f5d15c27f7bb/dash/Movie_English_195778_21226_transcode_OVP_VOD_20260807T031150_1920x1080_3600000_a_0_init.mp4" media="https://vod2.delivery.roku.com/63e1cdbb-75d6-4978-ab99-f5d15c27f7bb/dash/Movie_English_195778_21226_transcode_OVP_VOD_20260807T031150_1920x1080_3600000_a_0_$Number%09d$.mp4" startNumber="1" timescale="48000">
+          <SegmentTimeline>
+            <S t="0" d="288768"/>
+            <S t="288768" d="287744" r="2"/>
+            <S t="1152000" d="144384"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+    </AdaptationSet>
+  </Period>
+</MPD>
