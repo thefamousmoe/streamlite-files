@@ -1,0 +1,89 @@
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd" profiles="urn:mpeg:dash:profile:isoff-live:2011" type="dynamic" availabilityStartTime="2026-11-18T10:08:24Z" publishTime="2026-12-16T03:16:54.151Z" minimumUpdatePeriod="PT4S" minBufferTime="PT4S" timeShiftBufferDepth="PT1M" suggestedPresentationDelay="PT4S">
+  <BaseURL>https://live1819.delivery.roku.com/Content/DASH/Live/channel(0c94e4c0-11fc-48ca-b7ec-b6d2ef498721)/</BaseURL>
+  <Location>https://osm-use2.sr.roku.com/osm/v1/dash/use2/manifest/c2abd62a8b224e87a6757016864836f9/Content/DASH/Live/channel(0c94e4c0-11fc-48ca-b7ec-b6d2ef498721)/index.mpd</Location>
+  <Period id="5342" start="PT664H52M31.8986543S">
+    <EventStream schemeIdUri="urn:scte:scte35:2014:xml+bin" timescale="10000000">
+      <Event duration="0" id="11">
+        <scte35:SpliceInfoSection xmlns:scte35="urn:scte:scte35:2013:xml">
+          <scte35:SpliceInsert outOfNetworkIndicator="false"/>
+          <scte35:TimeSignal/>
+        </scte35:SpliceInfoSection>
+        <wstxns1:ScteBinarySignal xmlns:wstxns1="urn:scte:scte35:2014:xml+bin">/DAgAAAAAAAAAP/wDwUAAALdf0//HIwSsgAB3d0AAPL8a6o=</wstxns1:ScteBinarySignal>
+      </Event>
+    </EventStream>
+    <AdaptationSet mimeType="video/mp4" segmentAlignment="true" startWithSAP="1" par="16:9">
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" value="cenc"/>
+      <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95">
+        <cenc:pssh xmlns:cenc="urn:mpeg:cenc:2013">AAACenBzc2gAAAAAmgTweZhAQoarkuZb4IhflQAAAlpaAgAAAQABAFACPABXAFIATQBIAEUAQQBEAEUAUgAgAHgAbQBsAG4AcwA9ACIAaAB0AHQAcAA6AC8ALwBzAGMAaABlAG0AYQBzAC4AbQBpAGMAcgBvAHMAbwBmAHQALgBjAG8AbQAvAEQAUgBNAC8AMgAwADAANwAvADAAMwAvAFAAbABhAHkAUgBlAGEAZAB5AEgAZQBhAGQAZQByACIAIAB2AGUAcgBzAGkAbwBuAD0AIgA0AC4AMAAuADAALgAwACIAPgA8AEQAQQBUAEEAPgA8AFAAUgBPAFQARQBDAFQASQBOAEYATwA+ADwASwBFAFkATABFAE4APgAxADYAPAAvAEsARQBZAEwARQBOAD4APABBAEwARwBJAEQAPgBBAEUAUwBDAFQAUgA8AC8AQQBMAEcASQBEAD4APAAvAFAAUgBPAFQARQBDAFQASQBOAEYATwA+ADwASwBJAEQAPgA0AHIAWQBxAEoAYQBTAEYAcgBLAG8AagBGADkAdwBWAFcAVwBpAGsAUgBBAD0APQA8AC8ASwBJAEQAPgA8AEwAQQBfAFUAUgBMAD4AaAB0AHQAcAA6AC8ALwBwAHIALgBkAGUAdgAuAGUAeABwAHIAZQBzAHMAcABsAGEAeQAuAGMAbwBtAC8AcABsAGEAeQByAGUAYQBkAHkALwBSAGkAZwBoAHQAcwBNAGEAbgBhAGcAZQByAC4AYQBzAG0AeAA8AC8ATABBAF8AVQBSAEwAPgA8AC8ARABBAFQAQQA+ADwALwBXAFIATQBIAEUAQQBEAEUAUgA+AA==</cenc:pssh>
+      </ContentProtection>
+      
+      <Accessibility schemeIdUri="urn:scte:dash:cc:cea-608:2015" value="CC1=ENG"/>
+      <Representation id="1794996492314item-01item" bandwidth="350000" width="384" height="216" codecs="avc1.64000d" sar="1:1" frameRate="30" scanType="progressive">
+        <SegmentTemplate initialization="$RepresentationID$_init.m4i" media="$RepresentationID$_Segment-$Time$.m4v" startNumber="1" timescale="10000000" presentationTimeOffset="23935518319876">
+          <SegmentTimeline>
+            <S t="23944618319876" d="40000000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="1794996492314item-02item" bandwidth="550000" width="384" height="216" codecs="avc1.64000d" sar="1:1" frameRate="30" scanType="progressive">
+        <SegmentTemplate initialization="$RepresentationID$_init.m4i" media="$RepresentationID$_Segment-$Time$.m4v" startNumber="1" timescale="10000000" presentationTimeOffset="23935518319876">
+          <SegmentTimeline>
+            <S t="23944618319876" d="40000000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="1794996492314item-03item" bandwidth="750000" width="512" height="288" codecs="avc1.640015" sar="1:1" frameRate="30" scanType="progressive">
+        <SegmentTemplate initialization="$RepresentationID$_init.m4i" media="$RepresentationID$_Segment-$Time$.m4v" startNumber="1" timescale="10000000" presentationTimeOffset="23935518319876">
+          <SegmentTimeline>
+            <S t="23944618319876" d="40000000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="1794996492314item-04item" bandwidth="1200000" width="720" height="404" codecs="avc1.64001e" sar="405:404" frameRate="30" scanType="progressive">
+        <SegmentTemplate initialization="$RepresentationID$_init.m4i" media="$RepresentationID$_Segment-$Time$.m4v" startNumber="1" timescale="10000000" presentationTimeOffset="23935518319876">
+          <SegmentTimeline>
+            <S t="23944618319876" d="40000000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="1794996492314item-05item" bandwidth="2700000" width="1280" height="720" codecs="avc1.64001f" sar="1:1" frameRate="30" scanType="progressive">
+        <SegmentTemplate initialization="$RepresentationID$_init.m4i" media="$RepresentationID$_Segment-$Time$.m4v" startNumber="1" timescale="10000000" presentationTimeOffset="23935518319876">
+          <SegmentTimeline>
+            <S t="23944618319876" d="40000000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+      <Representation id="1794996492314item-06item" bandwidth="5500000" width="1920" height="1080" codecs="avc1.640028" sar="1:1" frameRate="30" scanType="progressive">
+        <SegmentTemplate initialization="$RepresentationID$_init.m4i" media="$RepresentationID$_Segment-$Time$.m4v" startNumber="1" timescale="10000000" presentationTimeOffset="23935518319876">
+          <SegmentTimeline>
+            <S t="23944618319876" d="40000000" r="14"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+    </AdaptationSet>
+    <AdaptationSet mimeType="audio/mp4" segmentAlignment="true" startWithSAP="1" lang="eng">
+      <Label>English (Original)</Label>
+      <Representation id="1794996492314item-07item" bandwidth="192000" codecs="mp4a.40.2" audioSamplingRate="48000">
+        <SegmentTemplate initialization="$RepresentationID$_init.m4i" media="$RepresentationID$_Segment-$Time$.m4a" startNumber="1" timescale="10000000" presentationTimeOffset="23935518319876">
+          <SegmentTimeline>
+            <S t="23944618319876" d="40106667"/>
+            <S t="23944658426543" d="39893333"/>
+            <S t="23944698319876" d="40106667"/>
+            <S t="23944738426543" d="39893333"/>
+            <S t="23944778319876" d="40106667"/>
+            <S t="23944818426543" d="39893333"/>
+            <S t="23944858319876" d="40106667"/>
+            <S t="23944898426543" d="39893333"/>
+            <S t="23944938319876" d="40106667"/>
+            <S t="23944978426543" d="39893333"/>
+            <S t="23945018319876" d="40106667"/>
+            <S t="23945058426543" d="39893333"/>
+            <S t="23945098319876" d="40106667"/>
+            <S t="23945138426543" d="39893333"/>
+            <S t="23945178319876" d="40106667"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+    </AdaptationSet>
+  </Period>
+</MPD>
