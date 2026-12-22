@@ -1,0 +1,147 @@
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 DASH-MPD.xsd" profiles="urn:mpeg:dash:profile:isoff-on-demand:2011" type="static" mediaPresentationDuration="PT23M17.150024S" minBufferTime="PT2S">
+  <Period id="0" start="PT0.015937245S">
+    <AdaptationSet id="0" contentType="video" mimeType="video/mp4" segmentAlignment="true" frameRate="15360/256" maxWidth="1280" maxHeight="720">
+      <ContentProtection schemeIdUri="urn:mpeg:dash:mp4protection:2011" xmlns:cenc="urn:mpeg:cenc:2013" cenc:default_KID="1f65ad81-abbc-e4ac-9f82-bfdc598a47c8" value="cenc"/>
+      
+      <ContentProtection schemeIdUri="urn:uuid:9a04f079-9840-4286-ab92-e65be0885f95" value="MSPR 2.0">
+        <cenc:pssh xmlns:cenc="urn:mpeg:cenc:2013">AAACenBzc2gAAAAAmgTweZhAQoarkuZb4IhflQAAAlpaAgAAAQABAFACPABXAFIATQBIAEUAQQBEAEUAUgAgAHgAbQBsAG4AcwA9ACIAaAB0AHQAcAA6AC8ALwBzAGMAaABlAG0AYQBzAC4AbQBpAGMAcgBvAHMAbwBmAHQALgBjAG8AbQAvAEQAUgBNAC8AMgAwADAANwAvADAAMwAvAFAAbABhAHkAUgBlAGEAZAB5AEgAZQBhAGQAZQByACIAIAB2AGUAcgBzAGkAbwBuAD0AIgA0AC4AMAAuADAALgAwACIAPgA8AEQAQQBUAEEAPgA8AFAAUgBPAFQARQBDAFQASQBOAEYATwA+ADwASwBFAFkATABFAE4APgAxADYAPAAvAEsARQBZAEwARQBOAD4APABBAEwARwBJAEQAPgBBAEUAUwBDAFQAUgA8AC8AQQBMAEcASQBEAD4APAAvAFAAUgBPAFQARQBDAFQASQBOAEYATwA+ADwASwBJAEQAPgBnAGEAMQBsAEgANwB5AHIAcgBPAFMAZgBnAHIALwBjAFcAWQBwAEgAeQBBAD0APQA8AC8ASwBJAEQAPgA8AEwAQQBfAFUAUgBMAD4AaAB0AHQAcAA6AC8ALwBwAHIALgBkAGUAdgAuAGUAeABwAHIAZQBzAHMAcABsAGEAeQAuAGMAbwBtAC8AcABsAGEAeQByAGUAYQBkAHkALwBSAGkAZwBoAHQAcwBNAGEAbgBhAGcAZQByAC4AYQBzAG0AeAA8AC8ATABBAF8AVQBSAEwAPgA8AC8ARABBAFQAQQA+ADwALwBXAFIATQBIAEUAQQBEAEUAUgA+AA==</cenc:pssh>
+        <mspr:pro xmlns:mspr="urn:microsoft:playready">WgIAAAEAAQBQAjwAVwBSAE0ASABFAEEARABFAFIAIAB4AG0AbABuAHMAPQAiAGgAdAB0AHAAOgAvAC8AcwBjAGgAZQBtAGEAcwAuAG0AaQBjAHIAbwBzAG8AZgB0AC4AYwBvAG0ALwBEAFIATQAvADIAMAAwADcALwAwADMALwBQAGwAYQB5AFIAZQBhAGQAeQBIAGUAYQBkAGUAcgAiACAAdgBlAHIAcwBpAG8AbgA9ACIANAAuADAALgAwAC4AMAAiAD4APABEAEEAVABBAD4APABQAFIATwBUAEUAQwBUAEkATgBGAE8APgA8AEsARQBZAEwARQBOAD4AMQA2ADwALwBLAEUAWQBMAEUATgA+ADwAQQBMAEcASQBEAD4AQQBFAFMAQwBUAFIAPAAvAEEATABHAEkARAA+ADwALwBQAFIATwBUAEUAQwBUAEkATgBGAE8APgA8AEsASQBEAD4AZwBhADEAbABIADcAeQByAHIATwBTAGYAZwByAC8AYwBXAFkAcABIAHkAQQA9AD0APAAvAEsASQBEAD4APABMAEEAXwBVAFIATAA+AGgAdAB0AHAAOgAvAC8AcAByAC4AZABlAHYALgBlAHgAcAByAGUAcwBzAHAAbABhAHkALgBjAG8AbQAvAHAAbABhAHkAcgBlAGEAZAB5AC8AUgBpAGcAaAB0AHMATQBhAG4AYQBnAGUAcgAuAGEAcwBtAHgAPAAvAEwAQQBfAFUAUgBMAD4APAAvAEQAQQBUAEEAPgA8AC8AVwBSAE0ASABFAEEARABFAFIAPgA=</mspr:pro>
+      </ContentProtection>
+      <SupplementalProperty schemeIdUri="urn:mpeg:mpegB:cicp:TransferCharacteristics" value="1"/>
+      <Representation id="2" bandwidth="3253943" width="1280" height="720" codecs="avc1.640020" sar="1:1" mimeType="video/mp4">
+        <SegmentTemplate initialization="https://cdn.jsdelivr.net/gh/thefamousmoe/streamlite-files@fd7552d9d63cc8020f9f48a6b30cd4c63e21fa17/rkinit/7fb950e0_ranscode_OVP_VOD_20261006T170745_1280x720_3000000_v_init.mp4" media="https://vod2.delivery.roku.com/c91352b7-fd7f-4b00-ba06-3bdc3b38c322/dash/Aphmau_S3_E23_transcode_OVP_VOD_20261006T170745_1280x720_3000000_v_$Number%09d$.mp4" startNumber="1" timescale="15360" presentationTimeOffset="244">
+          <SegmentTimeline>
+            <S t="245" d="92160" r="231"/>
+            <S t="21381365" d="79104"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation></AdaptationSet>
+    <AdaptationSet id="1" contentType="audio" mimeType="audio/mp4" segmentAlignment="true" startWithSAP="1" lang="en-us">
+      <Label>English (Original)</Label>
+      <Representation id="6" bandwidth="136837" codecs="mp4a.40.2" audioSamplingRate="48000" mimeType="audio/mp4">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <SegmentTemplate initialization="https://vod2.delivery.roku.com/c91352b7-fd7f-4b00-ba06-3bdc3b38c322/dash/Aphmau_S3_E23_transcode_OVP_VOD_20261006T170745_1920x1080_3600000_a_0_init.mp4" media="https://vod2.delivery.roku.com/c91352b7-fd7f-4b00-ba06-3bdc3b38c322/dash/Aphmau_S3_E23_transcode_OVP_VOD_20261006T170745_1920x1080_3600000_a_0_$Number%09d$.mp4" startNumber="1" timescale="48000" presentationTimeOffset="765">
+          <SegmentTimeline>
+            <S t="0" d="288768"/>
+            <S t="288768" d="287744" r="2"/>
+            <S t="1152000" d="288768"/>
+            <S t="1440768" d="287744" r="2"/>
+            <S t="2304000" d="288768"/>
+            <S t="2592768" d="287744" r="2"/>
+            <S t="3456000" d="288768"/>
+            <S t="3744768" d="287744" r="2"/>
+            <S t="4608000" d="288768"/>
+            <S t="4896768" d="287744" r="2"/>
+            <S t="5760000" d="288768"/>
+            <S t="6048768" d="287744" r="2"/>
+            <S t="6912000" d="288768"/>
+            <S t="7200768" d="287744" r="2"/>
+            <S t="8064000" d="288768"/>
+            <S t="8352768" d="287744" r="2"/>
+            <S t="9216000" d="288768"/>
+            <S t="9504768" d="287744" r="2"/>
+            <S t="10368000" d="288768"/>
+            <S t="10656768" d="287744" r="2"/>
+            <S t="11520000" d="288768"/>
+            <S t="11808768" d="287744" r="2"/>
+            <S t="12672000" d="288768"/>
+            <S t="12960768" d="287744" r="2"/>
+            <S t="13824000" d="288768"/>
+            <S t="14112768" d="287744" r="2"/>
+            <S t="14976000" d="288768"/>
+            <S t="15264768" d="287744" r="2"/>
+            <S t="16128000" d="288768"/>
+            <S t="16416768" d="287744" r="2"/>
+            <S t="17280000" d="288768"/>
+            <S t="17568768" d="287744" r="2"/>
+            <S t="18432000" d="288768"/>
+            <S t="18720768" d="287744" r="2"/>
+            <S t="19584000" d="288768"/>
+            <S t="19872768" d="287744" r="2"/>
+            <S t="20736000" d="288768"/>
+            <S t="21024768" d="287744" r="2"/>
+            <S t="21888000" d="288768"/>
+            <S t="22176768" d="287744" r="2"/>
+            <S t="23040000" d="288768"/>
+            <S t="23328768" d="287744" r="2"/>
+            <S t="24192000" d="288768"/>
+            <S t="24480768" d="287744" r="2"/>
+            <S t="25344000" d="288768"/>
+            <S t="25632768" d="287744" r="2"/>
+            <S t="26496000" d="288768"/>
+            <S t="26784768" d="287744" r="2"/>
+            <S t="27648000" d="288768"/>
+            <S t="27936768" d="287744" r="2"/>
+            <S t="28800000" d="288768"/>
+            <S t="29088768" d="287744" r="2"/>
+            <S t="29952000" d="288768"/>
+            <S t="30240768" d="287744" r="2"/>
+            <S t="31104000" d="288768"/>
+            <S t="31392768" d="287744" r="2"/>
+            <S t="32256000" d="288768"/>
+            <S t="32544768" d="287744" r="2"/>
+            <S t="33408000" d="288768"/>
+            <S t="33696768" d="287744" r="2"/>
+            <S t="34560000" d="288768"/>
+            <S t="34848768" d="287744" r="2"/>
+            <S t="35712000" d="288768"/>
+            <S t="36000768" d="287744" r="2"/>
+            <S t="36864000" d="288768"/>
+            <S t="37152768" d="287744" r="2"/>
+            <S t="38016000" d="288768"/>
+            <S t="38304768" d="287744" r="2"/>
+            <S t="39168000" d="288768"/>
+            <S t="39456768" d="287744" r="2"/>
+            <S t="40320000" d="288768"/>
+            <S t="40608768" d="287744" r="2"/>
+            <S t="41472000" d="288768"/>
+            <S t="41760768" d="287744" r="2"/>
+            <S t="42624000" d="288768"/>
+            <S t="42912768" d="287744" r="2"/>
+            <S t="43776000" d="288768"/>
+            <S t="44064768" d="287744" r="2"/>
+            <S t="44928000" d="288768"/>
+            <S t="45216768" d="287744" r="2"/>
+            <S t="46080000" d="288768"/>
+            <S t="46368768" d="287744" r="2"/>
+            <S t="47232000" d="288768"/>
+            <S t="47520768" d="287744" r="2"/>
+            <S t="48384000" d="288768"/>
+            <S t="48672768" d="287744" r="2"/>
+            <S t="49536000" d="288768"/>
+            <S t="49824768" d="287744" r="2"/>
+            <S t="50688000" d="288768"/>
+            <S t="50976768" d="287744" r="2"/>
+            <S t="51840000" d="288768"/>
+            <S t="52128768" d="287744" r="2"/>
+            <S t="52992000" d="288768"/>
+            <S t="53280768" d="287744" r="2"/>
+            <S t="54144000" d="288768"/>
+            <S t="54432768" d="287744" r="2"/>
+            <S t="55296000" d="288768"/>
+            <S t="55584768" d="287744" r="2"/>
+            <S t="56448000" d="288768"/>
+            <S t="56736768" d="287744" r="2"/>
+            <S t="57600000" d="288768"/>
+            <S t="57888768" d="287744" r="2"/>
+            <S t="58752000" d="288768"/>
+            <S t="59040768" d="287744" r="2"/>
+            <S t="59904000" d="288768"/>
+            <S t="60192768" d="287744" r="2"/>
+            <S t="61056000" d="288768"/>
+            <S t="61344768" d="287744" r="2"/>
+            <S t="62208000" d="288768"/>
+            <S t="62496768" d="287744" r="2"/>
+            <S t="63360000" d="288768"/>
+            <S t="63648768" d="287744" r="2"/>
+            <S t="64512000" d="288768"/>
+            <S t="64800768" d="287744" r="2"/>
+            <S t="65664000" d="288768"/>
+            <S t="65952768" d="287744" r="2"/>
+            <S t="66816000" d="247808"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+    </AdaptationSet>
+  </Period>
+</MPD>
